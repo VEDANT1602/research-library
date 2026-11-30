@@ -2,7 +2,7 @@
 
 Papers, technical reports and worked examples by Vedant Thaker. Each entry pairs the paper with the code, data notes and results for that edition.
 
-[Download BibTeX citations](references.bib) · [Machine-readable catalog](catalog.json)
+[Download BibTeX citations](references.bib) · [Machine-readable catalog](catalog.json) · [Smoke-test results](SMOKE_TESTS.md)
 
 ## Recent preprints
 
