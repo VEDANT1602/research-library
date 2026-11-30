@@ -4,9 +4,9 @@ The [catalog](catalog.json) identifies each tested edition by its Git commit and
 
 ## Recent preprints
 
-- **Coding-agent retention.** The clean checkout regenerated exact conditional ranges for 872 pairs. The observed loss count fell inside its pair-specific range in 786 cases. The artifact lists the 23 earlier Amazon Q passes absent from its later result.
-- **Charging commitments.** CBC independently agreed on all 384 offer-budget decisions, including 103 infeasible cases. Its 281 feasible schedules were checked against the charging constraints. Paired timing differences were recomputed from the archived runs, with the four source-date anchors as the bootstrap units.
-- **Standby capacity.** The tests reconstructed the Borg percentiles of 28, 119 and 120 and checked all 524 GPU timestamp omissions against the raw fault log. Omitting the eight-start batch gave 7 across 557 remaining starts. Omitting any other timestamp left 9.
+- **Coding-agent retention.** The analysis rebuilt all 872 conditional ranges and the peer-selection panels, reconstructed 51 source reports, verified the archived metadata, and regenerated the loss-share and repeat-performance analyses.
+- **Charging commitments.** Two current-HiGHS runs provided 15,360 timed calls. The checks compared all decisions with CBC, reconstructed 281 feasible schedules per run, and rebuilt per-roster costs and break-even estimates. A fresh checkout also exercised the current timing harness.
+- **Standby capacity.** The analysis regenerated the gap and load for all 5,134 Borg holdout departures. Tests reconstructed burst heads from raw records and checked the GPU result after omitting each of 524 timestamps.
 
 ## Ten earlier studies
 
