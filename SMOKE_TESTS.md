@@ -4,9 +4,9 @@ The [catalog](catalog.json) identifies each tested edition by its Git commit and
 
 ## Recent preprints
 
-- **Coding-agent retention.** Ten tests passed in a clean checkout. They cover the loss bounds, difficulty comparison, repeated-run identity and threshold calculations.
-- **Charging commitments.** The small live solver run passed. An independent binary-start formulation agreed with all 384 archived decisions. The verifier checked 7,680 pipeline records and reconstructed 281 feasible schedules.
-- **Standby capacity.** Twelve tests passed in a clean checkout, including reconstruction of the main Borg percentiles and the batch of eight events at one timestamp in the GPU-server trace.
+- **Coding-agent retention.** The clean checkout regenerated exact conditional ranges for 872 pairs. The observed loss count fell inside its pair-specific range in 786 cases. The artifact lists the 23 earlier Amazon Q passes absent from its later result.
+- **Charging commitments.** CBC independently agreed on all 384 offer-budget decisions, including 103 infeasible cases. Its 281 feasible schedules were checked against the charging constraints. Paired timing differences were recomputed from the archived runs, with the four source-date anchors as the bootstrap units.
+- **Standby capacity.** The tests reconstructed the Borg percentiles of 28, 119 and 120 and checked all 524 GPU timestamp omissions against the raw fault log. Omitting the eight-start batch gave 7 across 557 remaining starts. Omitting any other timestamp left 9.
 
 ## Ten earlier studies
 
