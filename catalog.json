@@ -1,5 +1,20 @@
 [
   {
+    "id": "microbiome-contrast-audit",
+    "title": "Detecting loss and confirming equivalence in an American Gut synthetic-data audit",
+    "author": "Vedant Thaker",
+    "year": 2026,
+    "collection": "Recent preprints",
+    "paper": "papers/microbiome-contrast-audit.pdf",
+    "repository": "https://github.com/VEDANT1602/microbiome-contrast-audit",
+    "artifact": "https://github.com/VEDANT1602/microbiome-contrast-audit/tree/bf497a37394a67fae06af4906e09a77aaf0205e7",
+    "manuscript": "https://github.com/VEDANT1602/microbiome-contrast-audit/blob/bf497a37394a67fae06af4906e09a77aaf0205e7/manuscript.md",
+    "source_commit": "bf497a37394a67fae06af4906e09a77aaf0205e7",
+    "source_pdf": "https://github.com/VEDANT1602/microbiome-contrast-audit/releases/download/preprint-v1.0/Johns_Hopkins_University_Microbiome_Contrast_Audit.pdf",
+    "sha256": "e5a0285144547576ca552a1545b4fc40d875a8aa1dc62da4ee47bf9dcad6ccd4",
+    "type": "Preprint"
+  },
+  {
     "id": "coding-agent-retention-audit",
     "title": "A difficulty-matched reference for lost passes on SWE-bench Verified",
     "author": "Vedant Thaker",

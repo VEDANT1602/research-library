@@ -4,6 +4,7 @@ The [catalog](catalog.json) identifies each tested edition by its Git commit and
 
 ## Recent preprints
 
+- **Microbiome contrasts.** A clean checkout reproduced the aggregate tables, figure pixels and manuscript text. Independent source checks covered 9,511 donors, all 16 model means and 96 simulated decision rates.
 - **Coding-agent retention.** The analysis rebuilt all 872 conditional ranges and the peer-selection panels, reconstructed 51 source reports, verified the archived metadata, and regenerated the loss-share and repeat-performance analyses.
 - **Charging commitments.** Two current-HiGHS runs provided 15,360 timed calls. The checks compared all decisions with CBC, reconstructed 281 feasible schedules per run, and rebuilt per-roster costs and break-even estimates. A fresh checkout also exercised the current timing harness.
 - **Standby capacity.** The analysis regenerated the gap and load for all 5,134 Borg holdout departures. Tests reconstructed burst heads from raw records and checked the GPU result after omitting each of 524 timestamps.
