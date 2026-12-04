@@ -4,7 +4,7 @@ The [catalog](catalog.json) identifies each tested edition by its Git commit and
 
 ## Recent preprints
 
-- **Microbiome contrasts.** A clean checkout reproduced the aggregate tables, figure pixels and manuscript text. Independent source checks covered 9,511 donors, all 16 model means and 96 simulated decision rates.
+- **Microbiome contrasts.** Rebuilt all 19 aggregate CSVs, both figures and the cohort flow from three checksum-verified American Gut inputs. Checked signed-discrepancy curves, 100 stratified partitions, two exposures, the classifier and independent numerical identities. Verified every PDF page and the public release download.
 - **Coding-agent retention.** The analysis rebuilt all 872 conditional ranges and the peer-selection panels, reconstructed 51 source reports, verified the archived metadata, and regenerated the loss-share and repeat-performance analyses.
 - **Charging commitments.** Two current-HiGHS runs provided 15,360 timed calls. The checks compared all decisions with CBC, reconstructed 281 feasible schedules per run, and rebuilt per-roster costs and break-even estimates. A fresh checkout also exercised the current timing harness.
 - **Standby capacity.** The analysis regenerated the gap and load for all 5,134 Borg holdout departures. Tests reconstructed burst heads from raw records and checked the GPU result after omitting each of 524 timestamps.

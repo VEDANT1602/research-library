@@ -1,17 +1,17 @@
 [
   {
     "id": "microbiome-contrast-audit",
-    "title": "Detecting loss and confirming equivalence in an American Gut synthetic-data audit",
+    "title": "Planning equivalence audits for synthetic microbiome data: two dietary contrasts in American Gut",
     "author": "Vedant Thaker",
     "year": 2026,
     "collection": "Recent preprints",
     "paper": "papers/microbiome-contrast-audit.pdf",
     "repository": "https://github.com/VEDANT1602/microbiome-contrast-audit",
-    "artifact": "https://github.com/VEDANT1602/microbiome-contrast-audit/tree/bf497a37394a67fae06af4906e09a77aaf0205e7",
-    "manuscript": "https://github.com/VEDANT1602/microbiome-contrast-audit/blob/bf497a37394a67fae06af4906e09a77aaf0205e7/manuscript.md",
-    "source_commit": "bf497a37394a67fae06af4906e09a77aaf0205e7",
-    "source_pdf": "https://github.com/VEDANT1602/microbiome-contrast-audit/releases/download/preprint-v1.0/Johns_Hopkins_University_Microbiome_Contrast_Audit.pdf",
-    "sha256": "e5a0285144547576ca552a1545b4fc40d875a8aa1dc62da4ee47bf9dcad6ccd4",
+    "artifact": "https://github.com/VEDANT1602/microbiome-contrast-audit/tree/fcc13783ad3c0abfc8ab25f3d31d4e5a809d48df",
+    "manuscript": "https://github.com/VEDANT1602/microbiome-contrast-audit/blob/fcc13783ad3c0abfc8ab25f3d31d4e5a809d48df/manuscript.md",
+    "source_commit": "fcc13783ad3c0abfc8ab25f3d31d4e5a809d48df",
+    "source_pdf": "https://github.com/VEDANT1602/microbiome-contrast-audit/releases/download/preprint-v2.0/Johns_Hopkins_University_Microbiome_Contrast_Audit.pdf",
+    "sha256": "2ef2eabf9cdf9443d44e509335a7eb4f0e061de6e67df606bfb5083b18836456",
     "type": "Preprint"
   },
   {
