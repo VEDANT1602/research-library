@@ -1,6 +1,6 @@
 # Release checks
 
-The [catalog](catalog.json) identifies each tested edition by its Git commit and PDF checksum. The library check opens every PDF, verifies its checksum and matches the title to its README and BibTeX entries. With `--online` it also downloads each original PDF and verifies the bytes.
+The [catalog](catalog.json) identifies each tested edition by its Git commit and PDF checksum. The library check opens every PDF, verifies its checksum and matches the title to its catalog and BibTeX entries. With `--online` it also downloads each original PDF and verifies the bytes.
 
 ## Recent preprints
 

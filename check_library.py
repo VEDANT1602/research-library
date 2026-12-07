@@ -46,6 +46,8 @@ def check_citations(papers, bibliography):
 def check(online):
     papers = json.loads((ROOT/'catalog.json').read_text(encoding='utf-8'))
     readme = (ROOT/'README.md').read_text(encoding='utf-8')
+    index = (ROOT/'CATALOG.md').read_text(encoding='utf-8')
+    require('[full catalog](CATALOG.md)' in readme, 'Missing link to the catalog')
     bibliography = (ROOT/'references.bib').read_text(encoding='utf-8')
     paths = {p['paper'] for p in papers}
     require(len(paths) == len(papers) > 0, 'Missing or duplicate paper paths')
@@ -57,9 +59,9 @@ def check(online):
         require(hashlib.sha256(data).hexdigest() == paper['sha256'], f'Checksum mismatch for {file.name}')
         require(re.fullmatch('[a-f0-9]{40}', paper['source_commit']), f'Invalid commit for {file.name}')
         require(paper['source_commit'] in paper['artifact'], f'Unpinned artifact for {file.name}')
-        require(f"[{paper['title']}]({paper['paper']})" in readme and paper['artifact'] in readme, f'Missing index entry for {file.name}')
+        require(f"[{paper['title']}]({paper['paper']})" in index and paper['artifact'] in index, f'Missing index entry for {file.name}')
     check_citations(papers, bibliography)
-    for link in re.findall(r'\]\(([^)]+)\)', readme):
+    for link in re.findall(r'\]\(([^)]+)\)', readme + '\n' + index):
         if not link.startswith(('https://', '#')):
             require((ROOT/link).is_file(), f'Broken README target {link}')
     if online:
